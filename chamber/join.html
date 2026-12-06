@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Emanuel Herrera">
+    <meta name="description" content="Apply to join the Guatemala City Chamber of Commerce.">
+    <title>Join | Guatemala City Chamber of Commerce | WDD 231</title>
+
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <link rel="stylesheet" href="styles/join.css">
+
+    <!-- JAVASCRIPT -->
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/join.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">
+                <img src="images/logo.svg" alt="Guatemala City Chamber logo" width="45" height="45">
+                <span>Guatemala City Chamber of Commerce</span>
+            </a>
+
+            <button id="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation"
+                aria-expanded="false">
+                &#9776;
+            </button>
+        </div>
+    </header>
+
+    <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+        <div class="nav-inner">
+            <a href="index.html">Home</a>
+            <a href="discover.html">Discover</a>
+            <a href="directory.html">Directory</a>
+            <a href="join.html" aria-current="page">Join</a>
+        </div>
+    </nav>
+
+    <main>
+        <h1>Join Our Chamber</h1>
+        <p class="intro">Complete the application below to become a member of our chamber.</p>
+
+        <div class="join-layout">
+
+            <!-- APPLICATION FORM -->
+            <section class="join-panel">
+                <h2>Membership Application</h2>
+
+                <div class="join-content">
+                    <p>Fields marked * are required.</p>
+
+                    <form class="join-form" method="get" action="thankyou.html">
+                        <label>
+                            First Name *
+                            <input type="text" name="firstName" title="Enter your first name" autocomplete="given-name"
+                                required>
+                        </label>
+
+                        <label>
+                            Last Name *
+                            <input type="text" name="lastName" title="Enter your last name" autocomplete="family-name"
+                                required>
+                        </label>
+
+                        <label>
+                            Organizational Title
+                            <input type="text" name="organizationTitle"
+                                title="At least seven letters, spaces or hyphens" autocomplete="organization-title"
+                                pattern="[A-Za-z \-]{7,}">
+                        </label>
+
+                        <label>
+                            Email Address *
+                            <input type="email" name="email" title="Enter your email address" autocomplete="email"
+                                placeholder="name@example.com" required>
+                        </label>
+
+                        <label>
+                            Mobile Phone *
+                            <input type="tel" name="phone" title="Enter your mobile phone number" autocomplete="tel"
+                                required>
+                        </label>
+
+                        <label>
+                            Business / Organization Name *
+                            <input type="text" name="organization" title="Enter your organization name"
+                                autocomplete="organization" required>
+                        </label>
+
+                        <label>
+                            Membership Level *
+                            <select name="membership" title="Choose a membership level" autocomplete="off" required>
+                                <option value="" selected disabled>Select a membership</option>
+                                <option value="np">NP Membership</option>
+                                <option value="bronze">Bronze Membership</option>
+                                <option value="silver">Silver Membership</option>
+                                <option value="gold">Gold Membership</option>
+                            </select>
+                        </label>
+
+                        <label>
+                            Business / Organization Description
+                            <textarea name="description" title="Describe your organization" autocomplete="off"
+                                rows="4"></textarea>
+                        </label>
+
+                        <input type="hidden" name="timestamp" id="timestamp">
+
+                        <button class="form-submit" type="submit">Submit Application</button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- MEMBERSHIP CARDS -->
+            <section class="join-panel" aria-labelledby="levels-heading">
+                <h2 id="levels-heading">Membership Levels</h2>
+
+                <div class="join-content">
+                    <p>View the benefits of each membership level.</p>
+
+                    <div class="membership-card">
+                        <h3>NP Membership</h3>
+                        <p>Free for nonprofit organizations</p>
+                        <button type="button" data-modal="np-modal">View Benefits</button>
+                    </div>
+
+                    <div class="membership-card">
+                        <h3>Bronze Membership</h3>
+                        <p>Q 500 per year</p>
+                        <button type="button" data-modal="bronze-modal">View Benefits</button>
+                    </div>
+
+                    <div class="membership-card">
+                        <h3>Silver Membership</h3>
+                        <p>Q 1,000 per year</p>
+                        <button type="button" data-modal="silver-modal">View Benefits</button>
+                    </div>
+
+                    <div class="membership-card">
+                        <h3>Gold Membership</h3>
+                        <p>Q 2,000 per year</p>
+                        <button type="button" data-modal="gold-modal">View Benefits</button>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- MEMBERSHIP MODALS -->
+        <dialog id="np-modal" aria-labelledby="np-title">
+            <h2 id="np-title">NP Membership</h2>
+            <p>Cost: Free</p>
+            <ul>
+                <li>Business directory listing</li>
+                <li>Monthly chamber newsletter</li>
+                <li>Community networking events</li>
+            </ul>
+            <button type="button" class="close-modal">Close</button>
+        </dialog>
+
+        <dialog id="bronze-modal" aria-labelledby="bronze-title">
+            <h2 id="bronze-title">Bronze Membership</h2>
+            <p>Cost: Q 500 per year</p>
+            <ul>
+                <li>All NP benefits</li>
+                <li>Access to business workshops</li>
+                <li>Member networking events</li>
+            </ul>
+            <button type="button" class="close-modal">Close</button>
+        </dialog>
+
+        <dialog id="silver-modal" aria-labelledby="silver-title">
+            <h2 id="silver-title">Silver Membership</h2>
+            <p>Cost: Q 1,000 per year</p>
+            <ul>
+                <li>All Bronze benefits</li>
+                <li>Discounts for chamber events</li>
+                <li>Featured directory listing</li>
+            </ul>
+            <button type="button" class="close-modal">Close</button>
+        </dialog>
+
+        <dialog id="gold-modal" aria-labelledby="gold-title">
+            <h2 id="gold-title">Gold Membership</h2>
+            <p>Cost: Q 2,000 per year</p>
+            <ul>
+                <li>All Silver benefits</li>
+                <li>Member spotlight on the home page</li>
+                <li>Special event advertising opportunities</li>
+            </ul>
+            <button type="button" class="close-modal">Close</button>
+        </dialog>
+    </main>
+
+    <footer>
+        <p><strong>Guatemala City Chamber of Commerce</strong></p>
+        <address>
+            Guatemala City, Guatemala<br>
+            Phone: +502 4455-4162<br>
+            Email: <a href="mailto:info@example.com">info@example.com</a>
+        </address>
+        <p>&copy; <span id="currentyear"></span> | Emanuel Herrera | WDD 231</p>
+        <p>Last Modified: <span id="lastModified"></span></p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,185 @@
+/* JOIN LAYOUT */
+
+.join-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* PANELS */
+
+.join-panel {
+    border: 1px solid #6B818C;
+    background-color: #EEE5E9;
+    min-width: 0;
+}
+
+.join-panel h2 {
+    margin: 0;
+    padding: 10px 15px;
+    background-color: #08415C;
+    color: #F1BF98;
+    font-size: 1.2rem;
+}
+
+.join-content {
+    padding: 15px;
+}
+
+.join-content>p:first-child {
+    margin-top: 0;
+}
+
+/* APPLICATION FORM */
+
+.join-form {
+    display: grid;
+    gap: 15px;
+}
+
+.join-form label {
+    display: block;
+    font-weight: bold;
+}
+
+.join-form input:not([type="hidden"]),
+.join-form select,
+.join-form textarea {
+    display: block;
+    width: 100%;
+    margin-top: 5px;
+    padding: 10px;
+    font: inherit;
+    font-weight: normal;
+    border: 1px solid #6B818C;
+    background-color: #EEE5E9;
+    color: #08415C;
+}
+
+.join-form textarea {
+    resize: vertical;
+}
+
+/* BUTTONS */
+
+.form-submit,
+.membership-card button,
+.close-modal {
+    padding: 10px 15px;
+    background-color: #F1BF98;
+    color: #08415C;
+    border: 2px solid #08415C;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.form-submit:hover,
+.membership-card button:hover,
+.close-modal:hover {
+    background-color: #08415C;
+    color: #F1BF98;
+}
+
+/* MEMBERSHIP CARDS */
+
+.membership-card {
+    margin-bottom: 15px;
+    border: 1px solid #6B818C;
+    background-color: #EEE5E9;
+    animation: cardFade 0.6s ease-out both;
+}
+
+.membership-card:last-child {
+    margin-bottom: 0;
+}
+
+.membership-card h3 {
+    margin: 0;
+    padding: 10px 15px;
+    background-color: #08415C;
+    color: #F1BF98;
+    font-size: 1.1rem;
+}
+
+.membership-card p {
+    margin: 10px 15px;
+}
+
+.membership-card button {
+    margin: 0 15px 15px;
+}
+
+/* CARD ANIMATION */
+
+.membership-card:nth-of-type(1) {
+    animation-delay: 0.1s;
+}
+
+.membership-card:nth-of-type(2) {
+    animation-delay: 0.2s;
+}
+
+.membership-card:nth-of-type(3) {
+    animation-delay: 0.3s;
+}
+
+.membership-card:nth-of-type(4) {
+    animation-delay: 0.4s;
+}
+
+@keyframes cardFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* MODALS */
+
+dialog {
+    width: 90%;
+    max-width: 400px;
+    border: 2px solid #08415C;
+    background-color: #EEE5E9;
+    color: #08415C;
+}
+
+dialog h2 {
+    margin-top: 0;
+}
+
+dialog li {
+    margin-bottom: 8px;
+}
+
+/* THANK YOU PAGE */
+
+.thankyou-panel {
+    max-width: 650px;
+}
+
+#application-details p {
+    margin: 0;
+    padding: 10px 0;
+    border-bottom: 1px solid #6B818C;
+    overflow-wrap: anywhere;
+}
+
+/* DESKTOP LAYOUT */
+
+@media screen and (min-width: 800px) {
+    .join-layout {
+        grid-template-columns: 2fr 1fr;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .membership-card {
+        animation: none;
+    }
+}
