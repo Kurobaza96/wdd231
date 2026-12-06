@@ -1,0 +1,41 @@
+/* Tablet and Desktop */
+
+@media screen and (min-width: 650px) {
+
+    /* Hide hamburger menu */
+
+    #menu-toggle {
+        display: none;
+    }
+
+    /* Horizontal navigation */
+
+    .nav-inner {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .nav-inner a {
+        padding: 12px 30px;
+    }
+
+    /* Two business columns */
+
+    .members.grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Larger Desktop */
+
+@media screen and (min-width: 900px) {
+
+    /* Three business columns */
+
+    .members.grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}

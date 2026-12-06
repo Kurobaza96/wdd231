@@ -3,7 +3,7 @@
   {
     "name": "Altura Coffee Collective",
     "address": "Zona 4, Guatemala City, Guatemala",
-    "phone": "+502 0000-0101",
+    "phone": "+502 7070-0101",
     "website": "https://example.com/?business=altura-coffee",
     "image": "altura-coffee.svg",
     "membership": 3,
@@ -13,7 +13,7 @@
   {
     "name": "MayaTech Solutions",
     "address": "Zona 10, Guatemala City, Guatemala",
-    "phone": "+502 0000-0102",
+    "phone": "+502 7070-0102",
     "website": "https://example.com/?business=mayatech",
     "image": "mayatech.svg",
     "membership": 3,
@@ -23,7 +23,7 @@
   {
     "name": "Verde Vivo Gardens",
     "address": "Zona 15, Guatemala City, Guatemala",
-    "phone": "+502 0000-0103",
+    "phone": "+502 7070-0103",
     "website": "https://example.com/?business=verde-vivo",
     "image": "verde-vivo.svg",
     "membership": 2,
@@ -33,7 +33,7 @@
   {
     "name": "Quetzal Logistics",
     "address": "Zona 12, Guatemala City, Guatemala",
-    "phone": "+502 0000-0104",
+    "phone": "+502 7070-0104",
     "website": "https://example.com/?business=quetzal-logistics",
     "image": "quetzal-logistics.svg",
     "membership": 2,
@@ -43,7 +43,7 @@
   {
     "name": "Luna Artisan Studio",
     "address": "Zona 1, Guatemala City, Guatemala",
-    "phone": "+502 0000-0105",
+    "phone": "+502 7070-0105",
     "website": "https://example.com/?business=luna-artisan",
     "image": "luna-artisan.svg",
     "membership": 1,
@@ -53,7 +53,7 @@
   {
     "name": "Conecta Learning Hub",
     "address": "Zona 9, Guatemala City, Guatemala",
-    "phone": "+502 0000-0106",
+    "phone": "+502 7070-0106",
     "website": "https://example.com/?business=conecta-learning",
     "image": "conecta-learning.svg",
     "membership": 2,
@@ -63,7 +63,7 @@
   {
     "name": "Mercado del Sol",
     "address": "Zona 11, Guatemala City, Guatemala",
-    "phone": "+502 0000-0107",
+    "phone": "+502 7070-0107",
     "website": "https://example.com/?business=mercado-del-sol",
     "image": "mercado-del-sol.svg",
     "membership": 1,
@@ -73,7 +73,7 @@
   {
     "name": "Salud Integral GT",
     "address": "Zona 14, Guatemala City, Guatemala",
-    "phone": "+502 0000-0108",
+    "phone": "+502 7070-0108",
     "website": "https://example.com/?business=salud-integral",
     "image": "salud-integral.svg",
     "membership": 3,
