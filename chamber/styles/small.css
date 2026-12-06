@@ -221,10 +221,6 @@ footer a:focus-visible {
     margin: 15px 0;
 }
 
-#current-temp {
-    font-weight: bold;
-}
-
 #weather-icon {
     display: block;
     margin: 0 auto;
