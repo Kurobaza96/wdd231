@@ -1,0 +1,274 @@
+/* General Styles */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Roboto", Arial, sans-serif;
+    background-color: #EEE5E9;
+    color: #08415C;
+    line-height: 1.5;
+}
+
+/* Header */
+
+.site-header {
+    background-color: #08415C;
+    color: #F1BF98;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 15px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #F1BF98;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.brand img {
+    width: 45px;
+    height: 45px;
+}
+
+/* Hamburger Menu */
+
+#menu-toggle {
+    background-color: #F1BF98;
+    color: #08415C;
+    border: 1px solid #F1BF98;
+    padding: 5px 10px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Navigation */
+
+.site-nav {
+    background-color: #08415C;
+}
+
+.nav-inner {
+    display: none;
+    flex-direction: column;
+}
+
+.site-nav.is-open .nav-inner {
+    display: flex;
+}
+
+.nav-inner a {
+    display: block;
+    padding: 12px 20px;
+    color: #F1BF98;
+    text-decoration: none;
+    text-align: center;
+}
+
+.nav-inner a:hover {
+    background-color: #F1BF98;
+    color: #08415C;
+}
+
+.nav-inner a[aria-current="page"] {
+    background-color: #F1BF98;
+    color: #08415C;
+}
+
+/* Main */
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 15px;
+}
+
+h1 {
+    font-size: 2rem;
+    margin: 0 0 20px;
+}
+
+/* Page Layout */
+
+.page-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* Sections */
+
+section {
+    border: 1px solid #6B818C;
+}
+
+section h2 {
+    background-color: #08415C;
+    color: #F1BF98;
+    margin: 0;
+    padding: 10px 15px;
+    font-size: 1.2rem;
+}
+
+.section-content {
+    padding: 15px;
+}
+
+.section-content p {
+    margin-top: 0;
+}
+
+/* Student Photo */
+
+.photo-section img {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* Course Filters */
+
+.filter-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filter-group button {
+    flex: 1;
+    padding: 10px;
+    background-color: #F1BF98;
+    color: #08415C;
+    border: 2px solid #08415C;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.filter-group button:hover {
+    background-color: #08415C;
+    color: #F1BF98;
+}
+
+.filter-group button[aria-pressed="true"] {
+    background-color: #08415C;
+    color: #F1BF98;
+}
+
+/* Course List */
+
+.course-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.course-card {
+    border: 1px solid #6B818C;
+    background-color: #F1BF98;
+    padding: 15px;
+}
+
+.course-card h3 {
+    margin: 0 0 5px;
+    font-size: 1.1rem;
+}
+
+.course-name {
+    margin: 0 0 10px;
+}
+
+.course-meta {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 0.9rem;
+}
+
+/* Completed Courses */
+
+.course-card.completed {
+    background-color: #EEE5E9;    
+}
+
+.course-status {
+    font-weight: bold;
+}
+
+/* Total Credits */
+
+.credit-total {
+    text-align: center;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin: 20px 0 0;
+}
+
+/* Footer */
+
+footer {
+    background-color: #08415C;
+    color: #F1BF98;
+    text-align: center;
+    padding: 20px 15px;
+}
+
+footer p {
+    margin: 10px 0;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #F1BF98;
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+.social-links img {
+    width: 24px;
+    height: 24px;
+}
+
+/* Keyboard Focus */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid #08415C;
+    outline-offset: 3px;
+}
+
+header a:focus-visible,
+header button:focus-visible,
+nav a:focus-visible,
+footer a:focus-visible {
+    outline-color: #F1BF98;
+}
