@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Emanuel Herrera">
+    <meta name="description"
+        content="Discover local businesses, events, and networking opportunities at the Guatemala City Chamber of Commerce.">
+
+    <title>Guatemala City Chamber of Commerce | Home | WDD 231</title>
+
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+
+    <!-- Facebook Open Graph -->
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Guatemala City Chamber of Commerce | Home">
+    <meta property="og:description"
+        content="Connect with local businesses and discover opportunities in Guatemala City.">
+    <meta property="og:url" content="https://kurobaza96.github.io/wdd231/chamber/index.html">
+    <meta property="og:image" content="https://kurobaza96.github.io/wdd231/chamber/images/chamber-social.png">
+    <meta property="og:image:alt" content="Guatemala City Chamber of Commerce">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <link rel="stylesheet" href="styles/home.css">
+
+    <!-- JavaScript -->
+
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/weather.js" defer></script>
+    <script src="scripts/spotlights.js" defer></script>
+
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <div class="header-inner">
+
+            <a class="brand" href="index.html">
+                <img src="images/logo.svg" alt="Guatemala City Chamber logo" width="45" height="45">
+
+                <span>Guatemala City Chamber of Commerce</span>
+            </a>
+
+            <button id="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation"
+                aria-expanded="false">
+                &#9776;
+            </button>
+
+        </div>
+
+    </header>
+
+    <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+
+        <div class="nav-inner">
+
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="discover.html">Discover</a>
+            <a href="directory.html">Directory</a>
+            <a href="join.html">Join</a>
+
+        </div>
+
+    </nav>
+
+    <main>
+
+        <!-- HERO -->
+
+        <div class="hero">
+        
+            <div class="hero-content">
+        
+                <h2>Connecting</h2>
+        
+                <p>
+                    Supporting local businesses and building
+                    a stronger community in Guatemala City.
+                </p>
+        
+                <a href="join.html" class="join-button">
+                    Join the Chamber
+                </a>
+        
+            </div>
+        
+        </div>
+
+        </div>
+
+        <h1>Home</h1>
+
+        <!-- EVENTS AND WEATHER -->
+
+        <div class="home-information">
+
+            <!-- EVENTS -->
+
+            <section class="home-card">
+
+                <h2>Events</h2>
+
+                <div class="card-content">
+
+                    <h3>Business Networking</h3>
+
+                    <p>December 10, 2026</p>
+
+                    <p>
+                        Meet local entrepreneurs and create
+                        new business connections.
+                    </p>
+
+                    <hr>
+
+                    <h3>Entrepreneurs Workshop</h3>
+
+                    <p>December 15, 2026</p>
+
+                    <p>
+                        Learn practical strategies to develop
+                        and grow your business.
+                    </p>
+
+                    <p class="event-note">
+                        Upcoming events are subject to change.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- CURRENT WEATHER -->
+
+            <section class="home-card">
+
+                <h2>Current Weather</h2>
+
+                <div class="card-content current-weather">
+
+                    <p id="weather-status">
+                        Loading weather...
+                    </p>
+
+                    <img id="weather-icon" alt="" width="100" height="100" hidden>
+
+                    <p id="current-temp"></p>
+
+                    <p id="weather-description"></p>
+
+                    <p>Guatemala City, Guatemala</p>
+
+                </div>
+
+            </section>
+
+            <!-- WEATHER FORECAST -->
+
+            <section class="home-card">
+
+                <h2>Weather Forecast</h2>
+
+                <div class="card-content">
+
+                    <p>Three-Day Forecast</p>
+
+                    <div id="forecast">
+                        Loading forecast...
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- MEMBER SPOTLIGHTS -->
+
+        <section class="spotlights-section">
+
+            <h2>Member Spotlights</h2>
+
+            <p>
+                Discover some of our Gold and Silver chamber members.
+            </p>
+
+            <div id="spotlights" class="members grid"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            <strong>Guatemala City Chamber of Commerce</strong>
+        </p>
+
+        <address>
+            Guatemala City, Guatemala<br>
+            Phone: +502 4455-4162<br>
+            Email:
+            <a href="mailto:info@example.com">
+                info@example.com
+            </a>
+        </address>
+
+        <p>
+            &copy; <span id="currentyear"></span>
+            | Emanuel Herrera | WDD 231
+        </p>
+
+        <p>
+            Last Modified:
+            <span id="lastModified"></span>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

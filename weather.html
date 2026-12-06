@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Emanuel Herrera">
+    <meta name="description" content="Current weather conditions Guatemala City using the OpenWeatherMap API.">
+
+    <title>Weather API Test | WDD231</title>
+
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/weather.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <div class="header-inner">
+
+            <a class="brand" href="index.html">
+                <img src="images/logo.svg" alt="EH logo" width="45" height="45">
+                <span>Emanuel Herrera</span>
+            </a>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <h1>OpenWeatherMap.org API Test</h1>
+
+        <section class="weather-section">
+
+            <h2>Current Weather</h2>
+
+            <div class="section-content">
+
+                <p>
+                    The current temperature in Guatemala City is
+                    <span id="current-temp"></span>
+                </p>
+
+                <figure id="weather-figure" hidden>
+                    <img id="weather-icon" alt="" width="100" height="100">
+                    <figcaption></figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+    
+        <nav class="social-links" aria-label="Social media links">
+    
+            <a href="https://github.com/kurobaza96/wdd231" target="_blank" rel="noopener noreferrer">
+    
+                <img src="images/github.svg" alt="" width="24" height="24">
+                GitHub
+            </a>
+    
+            <a href="https://www.linkedin.com/in/emixherrera/" target="_blank" rel="noopener noreferrer">
+    
+                <img src="images/linkedin.svg" alt="" width="24" height="24">
+                LinkedIn
+            </a>
+    
+            <a href="https://kurobaza96.github.io/cvexample2/#home" target="_blank" rel="noopener noreferrer">
+    
+                <img src="images/portfolio.svg" alt="" width="24" height="24">
+                Portfolio
+            </a>
+    
+        </nav>
+    
+        <p>
+            &copy; <span id="currentyear"></span>
+            | Emanuel Herrera | Weather API Test
+        </p>
+    
+        <p>
+            Last Modified:
+            <span id="lastModified"></span>
+        </p>
+    
+    </footer>
+
+</body>
+
+</html>

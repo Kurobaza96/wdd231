@@ -1,0 +1,213 @@
+/* HERO */
+
+.hero {
+    background-color: #08415C;
+    margin-bottom: 20px;
+    padding: 25px 40px;
+}
+
+.hero-content {
+    color: #F1BF98;
+}
+
+.hero-content h2 {
+    margin: 0 0 10px;
+    font-size: 2rem;
+}
+
+.hero-content p {
+    margin: 0 0 20px;
+}
+
+
+/* JOIN BUTTON */
+
+.join-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #F1BF98;
+    color: #08415C;
+    border: 2px solid #F1BF98;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.join-button:hover,
+.join-button:focus-visible {
+    background-color: #08415C;
+    color: #F1BF98;
+}
+
+.hero-content .join-button:focus-visible {
+    outline-color: #F1BF98;
+}
+
+
+/* HOME INFORMATION */
+
+.home-information {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+
+/* HOME CARDS */
+
+.home-card {
+    min-width: 0;
+    border: 1px solid #6B818C;
+    background-color: #EEE5E9;
+}
+
+.home-card h2 {
+    margin: 0;
+    padding: 10px 15px;
+    background-color: #08415C;
+    color: #F1BF98;
+    font-size: 1.2rem;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.card-content h3 {
+    margin: 0 0 5px;
+    font-size: 1rem;
+}
+
+.card-content p {
+    margin: 0 0 10px;
+}
+
+.card-content hr {
+    border: 0;
+    border-top: 1px solid #6B818C;
+    margin: 15px 0;
+}
+
+.event-note {
+    font-size: 0.85rem;
+}
+
+
+/* CURRENT WEATHER */
+
+.current-weather {
+    text-align: center;
+}
+
+#weather-icon:not([hidden]) {
+    display: block;
+    margin: 0 auto;
+}
+
+#current-temp {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+#weather-description {
+    text-transform: capitalize;
+}
+
+
+/* WEATHER FORECAST */
+
+.forecast-day {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #6B818C;
+}
+
+.forecast-day:last-child {
+    border-bottom: none;
+}
+
+
+/* MEMBER SPOTLIGHTS */
+
+.spotlights-section {
+    margin-top: 30px;
+}
+
+.spotlights-section>h2 {
+    margin-bottom: 10px;
+}
+
+.spotlights-section>p {
+    margin-bottom: 20px;
+}
+
+#spotlights .member-card {
+    text-align: center;
+}
+
+#spotlights .member-card img {
+    width: 100%;
+    height: 120px;
+    padding: 10px;
+    box-sizing: border-box;
+    object-fit: contain;
+}
+
+
+/* MEMBERSHIP LEVELS */
+
+.membership {
+    display: inline-block;
+    padding: 5px 15px;
+    border: 1px solid #08415C;
+    font-weight: bold;
+}
+
+.membership.gold {
+    background-color: #F1BF98;
+    color: #08415C;
+}
+
+.membership.silver {
+    background-color: #08415C;
+    color: #EEE5E9;
+}
+
+
+/* TABLET */
+
+@media screen and (min-width: 650px) {
+
+    .home-information {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* DESKTOP */
+
+@media screen and (min-width: 900px) {
+
+    .home-information {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+
+/* DESKTOP */
+
+@media screen and (min-width: 900px) {
+
+    .home-information {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .hero img {
+        height: 400px;
+    }
+
+}
