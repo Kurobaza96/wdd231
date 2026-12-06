@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Emanuel Herrera">
+    <meta name="description" content="Explore eight places of interest in Guatemala City.">
+    <title>Discover | Guatemala City Chamber of Commerce | WDD 231</title>
+
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <link rel="stylesheet" href="styles/discover.css">
+
+    <!-- JAVASCRIPT -->
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/discover.js" type="module"></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">
+                <img src="images/logo.svg" alt="Guatemala City Chamber logo" width="45" height="45">
+                <span>Guatemala City Chamber of Commerce</span>
+            </a>
+
+            <button id="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation"
+                aria-expanded="false">
+                &#9776;
+            </button>
+        </div>
+    </header>
+
+    <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+        <div class="nav-inner">
+            <a href="index.html">Home</a>
+            <a href="discover.html" aria-current="page">Discover</a>
+            <a href="directory.html">Directory</a>
+            <a href="join.html">Join</a>
+        </div>
+    </nav>
+
+    <main>
+
+        <h1>Discover Guatemala City</h1>
+
+        <p class="intro">
+            Guatemala City is the capital of Guatemala, with historic landmarks,
+            cultural museums, shopping areas, and places for families to enjoy.
+        </p>
+
+        <!-- City information -->
+        <section class="city-info" aria-labelledby="city-info-heading">
+            <h2 id="city-info-heading">Our City</h2>
+
+            <p>
+                <strong>Population:</strong> 923,392 residents in the municipality
+                (2018 Census).
+            </p>
+
+            <p>
+                <strong>Location:</strong> Department of Guatemala, Guatemala.
+            </p>
+
+            <p>
+                <strong>Highlights:</strong> Commerce, history, museums,
+                and local traditions.
+            </p>
+
+            <p class="source-note">
+                Population source:
+                <a href="https://censo2018.ine.gob.gt/explorador">INE, 2018 Census</a>.
+            </p>
+        </section>
+
+        <!-- Visitor message -->
+        <p id="visit-message" class="visit-message" aria-live="polite"></p>
+
+        <h2 class="places-heading">Places to Explore</h2>
+
+        <!-- The eight cards are added by discover.js -->
+        <div id="discover-cards" class="discover-grid"></div>
+
+    </main>
+
+    <footer>
+        <p><strong>Guatemala City Chamber of Commerce</strong></p>
+
+        <address>
+            Guatemala City, Guatemala<br>
+            Phone: +502 4455-4162<br>
+            Email: <a href="mailto:info@example.com">info@example.com</a>
+        </address>
+
+        <p>&copy; <span id="currentyear"></span> | Emanuel Herrera | WDD 231</p>
+        <p>Last Modified: <span id="lastModified"></span></p>
+    </footer>
+
+</body>
+
+</html>

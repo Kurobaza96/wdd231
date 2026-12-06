@@ -1,0 +1,176 @@
+/* CITY INFORMATION AND VISITOR MESSAGE */
+
+.city-info,
+.visit-message {
+    border: 1px solid #6B818C;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.city-info h2,
+.city-info p {
+    margin: 0 0 10px;
+}
+
+.city-info a {
+    color: #08415C;
+}
+
+
+/* SMALL SCREENS */
+
+.discover-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "a"
+        "b"
+        "c"
+        "d"
+        "e"
+        "f"
+        "g"
+        "h";
+    gap: 20px;
+}
+
+
+/* GRID AREAS */
+
+.discover-card:nth-child(1) {
+    grid-area: a;
+}
+
+.discover-card:nth-child(2) {
+    grid-area: b;
+}
+
+.discover-card:nth-child(3) {
+    grid-area: c;
+}
+
+.discover-card:nth-child(4) {
+    grid-area: d;
+}
+
+.discover-card:nth-child(5) {
+    grid-area: e;
+}
+
+.discover-card:nth-child(6) {
+    grid-area: f;
+}
+
+.discover-card:nth-child(7) {
+    grid-area: g;
+}
+
+.discover-card:nth-child(8) {
+    grid-area: h;
+}
+
+
+/* DISCOVER CARDS */
+
+.discover-card {
+    min-width: 0;
+    border: 1px solid #6B818C;
+    background-color: #EEE5E9;
+    display: flex;
+    flex-direction: column;
+}
+
+.discover-card h2 {
+    margin: 0;
+    padding: 10px 15px;
+    background-color: #08415C;
+    color: #F1BF98;
+    font-size: 1.2rem;
+}
+
+.discover-card figure {
+    margin: 15px;
+}
+
+.discover-card img {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.discover-card address,
+.discover-card p {
+    margin: 0 15px 10px;
+}
+
+.discover-card address {
+    font-style: normal;
+}
+
+.discover-card p {
+    flex: 1;
+}
+
+
+/* LEARN MORE BUTTON */
+
+.discover-card button {
+    margin: 0 15px 15px;
+    padding: 10px 15px;
+    background-color: #F1BF98;
+    color: #08415C;
+    border: 2px solid #08415C;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.discover-card button:hover {
+    background-color: #08415C;
+    color: #F1BF98;
+}
+
+
+/* MEDIUM SCREENS */
+
+@media screen and (min-width: 641px) {
+
+    .discover-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "a b"
+            "c c"
+            "d e"
+            "f f"
+            "g h";
+    }
+
+}
+
+
+/* LARGE SCREENS */
+
+@media screen and (min-width: 1025px) {
+
+    .discover-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-areas:
+            "a a b"
+            "c d e"
+            "f g g"
+            "h h h";
+    }
+
+}
+
+
+/* IMAGE HOVER EFFECT - NOT ON MOBILE */
+
+@media screen and (min-width: 641px) and (hover: hover) {
+
+    .discover-card img:hover {
+        filter: brightness(0.8);
+    }
+
+}
