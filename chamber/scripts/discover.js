@@ -9,6 +9,11 @@ places.forEach((place, index) => {
 
     card.className = "discover-card";
 
+    let loading = "lazy";
+    if (index < 2) {
+        loading = "eager";
+    }
+
     card.innerHTML = `
         <h2>${place.name}</h2>
 
@@ -17,27 +22,15 @@ places.forEach((place, index) => {
                 alt="${place.alt}"
                 width="300"
                 height="200"
-                loading="${index < 2 ? "eager" : "lazy"}">
+                loading="${loading}">
         </figure>
 
         <address>${place.address}</address>
 
         <p>${place.description}</p>
 
-        <button type="button" class="learn-more">Learn More</button>
+        <a href="${place.url}" class="learn-more" aria-label="Learn more about ${place.name}">Learn More</a>
     `;
-
-    // Open the website when Learn More is clicked.
-    const button = card.querySelector("button");
-
-    button.setAttribute(
-        "aria-label",
-        `Learn more about ${place.name} (opens in a new tab)`
-    );
-
-    button.addEventListener("click", () => {
-        window.open(place.url, "_blank", "noopener,noreferrer");
-    });
 
     cards.appendChild(card);
 });

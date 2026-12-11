@@ -44,20 +44,18 @@
                 <span>Guatemala City Chamber of Commerce</span>
             </a>
 
-            <button id="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation"
-                aria-expanded="false">
-                &#9776;
-            </button>
+            <button id="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="primary-navigation"
+                aria-expanded="false"></button>
         </div>
     </header>
 
     <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
-        <div class="nav-inner">
-            <a href="index.html">Home</a>
-            <a href="discover.html">Discover</a>
-            <a href="directory.html">Directory</a>
-            <a href="join.html" aria-current="page">Join</a>
-        </div>
+        <ul class="nav-inner">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="discover.html">Discover</a></li>
+            <li><a href="directory.html">Directory</a></li>
+            <li><a href="join.html" aria-current="page">Join</a></li>
+        </ul>
     </nav>
 
     <main>
@@ -145,25 +143,25 @@
                     <div class="membership-card">
                         <h3>NP Membership</h3>
                         <p>Free for nonprofit organizations</p>
-                        <button type="button" data-modal="np-modal">View Benefits</button>
+                        <button type="button" id="open-np">View Benefits</button>
                     </div>
 
                     <div class="membership-card">
                         <h3>Bronze Membership</h3>
                         <p>Q 500 per year</p>
-                        <button type="button" data-modal="bronze-modal">View Benefits</button>
+                        <button type="button" id="open-bronze">View Benefits</button>
                     </div>
 
                     <div class="membership-card">
                         <h3>Silver Membership</h3>
                         <p>Q 1,000 per year</p>
-                        <button type="button" data-modal="silver-modal">View Benefits</button>
+                        <button type="button" id="open-silver">View Benefits</button>
                     </div>
 
                     <div class="membership-card">
                         <h3>Gold Membership</h3>
                         <p>Q 2,000 per year</p>
-                        <button type="button" data-modal="gold-modal">View Benefits</button>
+                        <button type="button" id="open-gold">View Benefits</button>
                     </div>
                 </div>
             </section>
@@ -179,7 +177,7 @@
                 <li>Monthly chamber newsletter</li>
                 <li>Community networking events</li>
             </ul>
-            <button type="button" class="close-modal">Close</button>
+            <button type="button" class="close-modal" id="close-np">Close</button>
         </dialog>
 
         <dialog id="bronze-modal" aria-labelledby="bronze-title">
@@ -190,7 +188,7 @@
                 <li>Access to business workshops</li>
                 <li>Member networking events</li>
             </ul>
-            <button type="button" class="close-modal">Close</button>
+            <button type="button" class="close-modal" id="close-bronze">Close</button>
         </dialog>
 
         <dialog id="silver-modal" aria-labelledby="silver-title">
@@ -201,7 +199,7 @@
                 <li>Discounts for chamber events</li>
                 <li>Featured directory listing</li>
             </ul>
-            <button type="button" class="close-modal">Close</button>
+            <button type="button" class="close-modal" id="close-silver">Close</button>
         </dialog>
 
         <dialog id="gold-modal" aria-labelledby="gold-title">
@@ -212,7 +210,7 @@
                 <li>Member spotlight on the home page</li>
                 <li>Special event advertising opportunities</li>
             </ul>
-            <button type="button" class="close-modal">Close</button>
+            <button type="button" class="close-modal" id="close-gold">Close</button>
         </dialog>
     </main>
 

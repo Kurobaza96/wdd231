@@ -69,8 +69,7 @@ const courseButtons = document.querySelectorAll("[data-filter]");
 function createCourseCard(course) {
   const card = document.createElement("li");
 
-  card.className =
-    `course-card${course.completed ? " completed" : ""}`;
+  card.className = "course-card";
 
   const heading = document.createElement("h3");
   heading.textContent = `${course.subject} ${course.number}`;
@@ -84,8 +83,12 @@ function createCourseCard(course) {
 
   const status = document.createElement("span");
   status.className = "course-status";
-  status.textContent =
-    course.completed ? "✓ Completed" : "Not completed";
+  if (course.completed) {
+    card.classList.add("completed");
+    status.textContent = "✓ Completed";
+  } else {
+    status.textContent = "Not completed";
+  }
 
   const credits = document.createElement("span");
   credits.className = "course-credits";
@@ -101,15 +104,16 @@ function createCourseCard(course) {
 function renderCourses(filter = "ALL") {
   if (!courseList || !creditTotal) return;
 
-  const visibleCourses =
-    filter === "ALL"
-      ? courses
-      : courses.filter((course) => course.subject === filter);
+  let visibleCourses = courses;
+  if (filter !== "ALL") {
+    visibleCourses = courses.filter(course => course.subject === filter);
+  }
 
   // Display courses
-  courseList.replaceChildren(
-    ...visibleCourses.map(createCourseCard)
-  );
+  courseList.textContent = "";
+  visibleCourses.forEach(course => {
+    courseList.appendChild(createCourseCard(course));
+  });
 
   // Calculate total credits using reduce()
   const total = visibleCourses.reduce(

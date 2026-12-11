@@ -47,14 +47,13 @@ function displayMembers(members) {
 
         const membership = document.createElement("p");
 
-        const levels = {
-            1: "Member",
-            2: "Silver",
-            3: "Gold"
-        };
-
-        membership.textContent =
-            `Membership: ${levels[member.membership]}`;
+        if (member.membership === 1) {
+            membership.textContent = "Membership: Member";
+        } else if (member.membership === 2) {
+            membership.textContent = "Membership: Silver";
+        } else if (member.membership === 3) {
+            membership.textContent = "Membership: Gold";
+        }
 
         // Website link
 

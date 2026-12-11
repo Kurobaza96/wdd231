@@ -21,7 +21,7 @@
 
 .discover-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: 1fr;
     grid-template-areas:
         "a"
         "b"
@@ -116,7 +116,7 @@
 
 /* LEARN MORE BUTTON */
 
-.discover-card button {
+.discover-card .learn-more {
     margin: 0 15px 15px;
     padding: 10px 15px;
     background-color: #F1BF98;
@@ -124,9 +124,11 @@
     border: 2px solid #08415C;
     font-weight: bold;
     cursor: pointer;
+    text-align: center;
+    text-decoration: none;
 }
 
-.discover-card button:hover {
+.discover-card .learn-more:hover {
     background-color: #08415C;
     color: #F1BF98;
 }
@@ -137,7 +139,7 @@
 @media screen and (min-width: 641px) {
 
     .discover-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: 1fr 1fr;
         grid-template-areas:
             "a b"
             "c c"
@@ -154,7 +156,7 @@
 @media screen and (min-width: 1025px) {
 
     .discover-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: 1fr 1fr 1fr;
         grid-template-areas:
             "a a b"
             "c d e"
@@ -169,8 +171,22 @@
 
 @media screen and (min-width: 641px) and (hover: hover) {
 
-    .discover-card img:hover {
-        filter: brightness(0.8);
+    .discover-card img {
+        transition: transform 0.3s ease;
     }
 
+    .discover-card img:hover {
+        transform: scale(1.03);
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .discover-card img {
+        transition: none;
+    }
+
+    .discover-card img:hover {
+        transform: none;
+    }
 }

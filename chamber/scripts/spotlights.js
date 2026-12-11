@@ -57,9 +57,10 @@ function displaySpotlights(members) {
             Math.random() * eligibleMembers.length
         );
 
-        const member = eligibleMembers.splice(randomIndex, 1)[0];
+        const member = eligibleMembers[randomIndex];
 
         selectedMembers.push(member);
+        eligibleMembers.splice(randomIndex, 1);
 
     }
 
